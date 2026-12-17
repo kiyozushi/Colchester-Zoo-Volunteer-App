@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/zoo_background"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Volunteer Dashboard"
+            android:textSize="32sp"
+            android:textColor="@color/zoo_heading"
+            android:fontFamily="@font/roughly_yours"
+            android:layout_marginBottom="8dp" />
+        <TextView
+            android:id="@+id/tvWelcomeMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome!"
+            android:textSize="18sp"
+            android:textColor="@color/zoo_text"
+            android:fontFamily="@font/flamor_soft"
+            android:layout_marginBottom="24dp" />
+        <Button
+            android:id="@+id/btnOpenChat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open 1-to-1 Chat"
+            android:textSize="18sp"
+            android:textColor="@color/zoo_white"
+            android:fontFamily="@font/flamor_soft"
+            android:backgroundTint="@color/zoo_purple"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+        <Button
+            android:id="@+id/btnOpenGroupChat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Group Chat"
+            android:textSize="18sp"
+            android:textColor="@color/zoo_dark_brown"
+            android:fontFamily="@font/flamor_soft"
+            android:backgroundTint="@color/zoo_orange"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zoo Announcements"
+            android:textSize="20sp"
+            android:textColor="@color/zoo_heading"
+            android:fontFamily="@font/roughly_yours"
+            android:layout_marginBottom="12dp" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/zoo_divider"
+            android:layout_marginBottom="16dp" />
+        <ScrollView
+            android:id="@+id/scrollViewBroadcast"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="16dp">
+            <TextView
+                android:id="@+id/tvLatestBroadcast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Waiting for announcements..."
+                android:textSize="16sp"
+                android:textColor="@color/zoo_text"
+                android:fontFamily="@font/flamor_soft"
+                android:background="@color/zoo_surface"
+                android:padding="16dp" />
+        </ScrollView>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/zoo_divider"
+            android:layout_marginBottom="16dp" />
+        <Button
+            android:id="@+id/btnLogoutVolunteer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:textColor="@color/zoo_white"
+            android:fontFamily="@font/abellya"
+            android:backgroundTint="@color/zoo_logout"
+            android:layout_gravity="center_horizontal" />
+    </LinearLayout>
+</LinearLayout>

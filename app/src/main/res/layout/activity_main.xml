@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="28dp"
+    android:background="@color/zoo_background"
+    android:gravity="center"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@color/zoo_surface"
+        android:orientation="vertical">
+        <View
+            android:layout_width="56dp"
+            android:layout_height="4dp"
+            android:layout_marginBottom="22dp"
+            android:background="@color/zoo_orange" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Colchester Zoo"
+            android:textSize="32sp"
+            android:textColor="@color/zoo_heading"
+            android:fontFamily="@font/roughly_yours"
+            android:gravity="center" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VOLUNTEER &amp; STAFF PORTAL"
+            android:textSize="13sp"
+            android:textColor="@color/zoo_secondary_text"
+            android:fontFamily="@font/flamor_soft"
+            android:layout_marginBottom="28dp"
+            android:layout_marginTop="4dp"
+            android:letterSpacing="0.08"
+            android:gravity="center" />
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Email address"
+            android:inputType="textEmailAddress"
+            android:padding="14dp"
+            android:textColor="@color/zoo_text"
+            android:textColorHint="@color/zoo_secondary_text"
+            android:fontFamily="@font/flamor_soft"
+            android:backgroundTint="@color/zoo_heading" />
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:textColor="@color/zoo_text"
+            android:textColorHint="@color/zoo_secondary_text"
+            android:fontFamily="@font/flamor_soft"
+            android:backgroundTint="@color/zoo_heading" />
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:textSize="17sp"
+            android:textColor="@color/zoo_dark_brown"
+            android:fontFamily="@font/flamor_soft"
+            android:backgroundTint="@color/zoo_orange"
+            android:padding="14dp"
+            android:layout_marginTop="24dp" />
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="COLCHESTER ZOO VOLUNTEERS"
+        android:textSize="12sp"
+        android:textColor="@color/zoo_secondary_text"
+        android:fontFamily="@font/flamor_soft"
+        android:layout_marginTop="24dp"
+        android:letterSpacing="0.06"
+        android:gravity="center" />
+</LinearLayout>

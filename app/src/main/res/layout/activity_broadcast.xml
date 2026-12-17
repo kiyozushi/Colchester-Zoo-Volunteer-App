@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="39dp"
+    android:background="@color/zoo_background"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New Zoo Announcement"
+        android:textSize="24sp"
+        android:textColor="@color/zoo_heading"
+        android:layout_marginBottom="24dp"
+        android:textStyle="bold" />
+    <EditText
+        android:id="@+id/etBroadcastMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Type your announcement here..."
+        android:inputType="textMultiLine"
+        android:textColor="@color/zoo_text"
+        android:textColorHint="@color/zoo_secondary_text"
+        android:background="@android:drawable/edit_text"
+        android:backgroundTint="@color/zoo_surface"
+        android:minLines="4"
+        android:gravity="top|start"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp" />
+    <Button
+        android:id="@+id/btnSendBroadcastMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send to All Volunteers"
+        android:textSize="18sp"
+        android:textColor="@color/zoo_dark_brown"
+        android:backgroundTint="@color/zoo_heading"
+        android:padding="16dp" />
+</LinearLayout>
